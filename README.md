@@ -37,7 +37,10 @@ google-cybersecurity-professional-certificate/
 │   ├── README.md
 │   └── professional-statement.md
 │
-│
+├── 02-play-it-safe-manage-security-risks/
+│   ├── README.md
+│   └── portfolio-activity-controls-and-compliance-checklist.pdf
+|
 └── README.md
 ```
 
