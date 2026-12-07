@@ -40,13 +40,18 @@ google-cybersecurity-professional-certificate/
 ├── 02-play-it-safe-manage-security-risks/
 │   ├── README.md
 │   └── portfolio-activity-controls-and-compliance-checklist.pdf
-|
+│
+├── 03-connect-and-protect-networks-and-network-security/
+│   ├── README.md
+│   ├── activity-01-network-traffic-analysis.md
+│   └── activity-01-network-traffic-analysis.pdf
+│
 └── README.md
 ```
 
 The repository will be updated as I complete and document additional coursework.
 
-## Skills and Learning Areas
+## Technical Skills and Learning Areas
 
 - Cybersecurity Fundamentals
 - Security Risk Management
